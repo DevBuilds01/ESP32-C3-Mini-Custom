@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/ESP32-C3-MINI_logo.svg" width="120">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/ESP32-C3-MINI_logo.svg" width="120">
 </p>
 
 <h1 align="center">ESP32-C3 Mini Custom</h1>
@@ -18,8 +18,8 @@
 </p>
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/3D_Front.webp" width="48%">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/3D-Back.webp" width="48%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/3D_Front.png" width="48%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/3D-Back.png" width="48%">
 </p>
 
 ---
@@ -81,13 +81,13 @@ The board uses a four-layer PCB configuration with two internal ground layers.
 ### Internal Layer 1 — In1.Cu
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/Layers%20%281%29.webp" width="85%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/Layers (1).png" width="85%">
 </p>
 
 ### Internal Layer 2 — In2.Cu
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/Layers%20%282%29.webp" width="85%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/Layers (2).png" width="85%">
 </p>
 
 ## Pinout
@@ -106,7 +106,7 @@ The following pinout is viewed from the front, with the USB-C connector facing d
 | IO9 | IO10 |
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/3D_Front.webp" width="75%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/3D_Front.png" width="75%">
 </p>
 
 ## Schematic Design
@@ -120,10 +120,10 @@ The schematic is divided into five functional blocks:
 5. GPIO breakout headers
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/SCHematics.webp" width="100%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/SCHematics.png" width="100%">
 </p>
 
-[View or download the complete schematic PDF](ESP32-C3%20Mini%20Custom_eSIM/images/Schematic_C3%20mini.pdf)
+[View or download the complete schematic PDF](ESP32-C3 Mini Custom_eSIM/Images/Schematic_C3 mini.pdf)
 
 ## PCB Layout
 
@@ -132,7 +132,7 @@ The PCB layout incorporates internal ground planes, power distribution zones, co
 The design utilizes four copper layers to accommodate signal routing, power distribution and ground connectivity within a compact form factor.
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/PCNB%20Editor.webp" width="100%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/PCB Editor.png" width="100%">
 </p>
 
 ## 3D Visualization
@@ -140,26 +140,26 @@ The design utilizes four copper layers to accommodate signal routing, power dist
 ### Front and Back View
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/3D_Front.webp" width="48%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/3D_Front.png" width="48%">
   <img src="ESP32-C3 Mini Custom_eSIM/Images/3D-Back.png" width="48%">
 </p>
 
 ### Bare PCB View
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/3D_no%20Components.webp" width="85%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/3D_no Components.png" width="85%">
 </p>
 
 ### Side View
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/SIDE%20View.webp" width="100%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/SIDE View.png" width="100%">
 </p>
 
 ### USB-C Interface
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/USB%20Side.webp" width="100%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/USB Side.png" width="100%">
 </p>
 
 ## Design Verification
@@ -173,7 +173,7 @@ The design utilizes four copper layers to accommodate signal routing, power dist
 | Ignored tests | 4 |
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/ERC_Check.webp" width="100%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/ERC_Check.png" width="100%">
 </p>
 
 ### Design Rules Check (DRC)
@@ -192,7 +192,7 @@ The design utilizes four copper layers to accommodate signal routing, power dist
 | Unrouted connections | 0 |
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/DRC_Check.webp" width="100%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/DRC_Check.png" width="100%">
 </p>
 
 > [!NOTE]
@@ -207,19 +207,19 @@ The following screenshots document the progression from initial design errors to
 ### Initial Routing and Connectivity Errors
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/DRC_ERRORS%20%282%29.webp" width="100%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/DRC_ERRORS (2).png" width="100%">
 </p>
 
 ### Routing Corrections and Via Optimization
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/DRC_ERRORS%20%283%29.webp" width="100%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/DRC_ERRORS (3).png" width="100%">
 </p>
 
 ### Final Design Refinement
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/DRC_ERRORS%20%281%29.webp" width="100%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/DRC_ERRORS (1).png" width="100%">
 </p>
 
 ## Design Tools
@@ -238,7 +238,7 @@ The following tools and features were utilized:
 - 3D PCB viewer
 
 <p align="center">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/eSIM_View.webp" width="100%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/eSIM_View.png" width="100%">
 </p>
 
 Learn more about eSim:
