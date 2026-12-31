@@ -15,6 +15,7 @@
   <img src="https://img.shields.io/badge/EDA-eSim-orange">
   <img src="https://img.shields.io/badge/Architecture-RISC--V-purple">
   <img src="https://img.shields.io/badge/Status-Design%20Prototype-green">
+  <img src="https://img.shields.io/badge/License-CERN--OHL--P--2.0-blue">
 </p>
 
 <p align="center">
