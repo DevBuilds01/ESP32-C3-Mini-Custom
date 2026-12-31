@@ -141,7 +141,7 @@ The design utilizes four copper layers to accommodate signal routing, power dist
 
 <p align="center">
   <img src="ESP32-C3%20Mini%20Custom_eSIM/images/3D_Front.webp" width="48%">
-  <img src="ESP32-C3%20Mini%20Custom_eSIM/images/3D-Back.webp" width="48%">
+  <img src="ESP32-C3 Mini Custom_eSIM/Images/3D-Back.png" width="48%">
 </p>
 
 ### Bare PCB View
