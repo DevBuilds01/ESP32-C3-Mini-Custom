@@ -339,6 +339,28 @@ Potential applications of this development board include:
 - Educational electronics projects
 - Rapid hardware prototyping
 
+
+## License
+
+Copyright © 2026 Divyansh Pandey.
+
+SPDX-License-Identifier: CERN-OHL-P-2.0
+
+The original hardware design files of this project are
+licensed under the CERN Open Hardware Licence Version 2
+— Permissive (CERN-OHL-P-2.0).
+
+You are permitted to use, study, modify, manufacture
+and distribute this hardware design, including for
+commercial purposes, subject to the license terms.
+
+See the [LICENSE](LICENSE) file for complete details.
+
+This hardware is provided without warranty.
+
+Third-party components, libraries and assets remain
+subject to their respective licenses.
+
 ## Acknowledgements
 
 Special thanks to **FOSSEE, IIT Bombay**, for developing and maintaining eSim and supporting accessible, open-source electronics design tools.
